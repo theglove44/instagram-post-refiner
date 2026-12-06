@@ -1,5 +1,5 @@
 /**
- * Shared building blocks for Pulse's "The Wall" design (design-samples/05-wall.html).
+ * Shared building blocks for Pulse's "The Wall" design.
  */
 
 export const pct0 = (n) => (n == null ? '—' : Math.round(n * 100) + '%');
